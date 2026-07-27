@@ -1,0 +1,30 @@
+# 憑證（切勿提交）
+.env
+.env.local
+*.pem
+*.key
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 大型資料與媒體（本機保留，不上傳 Git）
+data/
+*.json
+lsy_*_images/
+old-site-reference/
+
+# 暫存預覽檔
+font-preview.html
+design-preview.html
+layout-preview.html
+
+# 上傳用原始圖檔（根目錄暫存圖）
+/*.png
+/*.jpg
+/*.jpeg
+/IMG_*.*
