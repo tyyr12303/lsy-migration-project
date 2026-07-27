@@ -28,6 +28,9 @@ data/
 lsy_*_images/
 old-site-reference/
 
+# 腳本產物（由 *_importer.py 生成，含舊站絕對網址）
+promotion_content_snippet.php
+
 # 暫存預覽檔
 font-preview.html
 design-preview.html
